@@ -1,4 +1,4 @@
-[![Build Status](https://github.com/sensyn-robotics/vaultenv/workflows/ci/badge.svg?branch=master)](https://github.com/sensyn-robotics/vaultenv/actions?query=branch%3Amaster) [![Codecov](https://img.shields.io/codecov/c/github/sensyn-robotics/vaultenv/master)](https://codecov.io/gh/sensyn-robotics/vaultenv/branch/master)
+[![Build Status](https://github.com/sensyn-robotics/vaultenv/workflows/ci/badge.svg?branch=main)](https://github.com/sensyn-robotics/vaultenv/actions?query=branch%3Amain)
 # vaultenv 
 Replace Azure Keyvault Secret Identifier written into .env etc.
 ## Installation

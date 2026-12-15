@@ -1,20 +1,19 @@
 name: ci
 on: [push]
 
+permissions:
+  contents: read
+
 jobs:
   build:
     name: Test
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/setup-go@v2
+      - uses: actions/checkout@v4
+      - uses: actions/setup-go@v5
         with:
           go-version-file: "go.mod"
-      - uses: actions/checkout@v2
       - name: go test
-        run: go test -v -race -cover -coverprofile=coverage.out ./...
-      - name: Codecov
-        uses: codecov/codecov-action@v1
-        with:
-          file: ./coverage.out
+        run: go test -v -race -cover ./...
       - name: Build
         run: go build -v .
